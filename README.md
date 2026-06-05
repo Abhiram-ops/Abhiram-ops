@@ -6,7 +6,7 @@
 
 # Hey, I'm Abhiram Lanka!
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%F0%9F%9A%80;AI+%26+Automation+Engineer+%F0%9F%A4%96;Cloud+Solutions+Architect+%E2%98%81%EF%B8%8F;Content+Creator+%26+Tech+Educator+%F0%9F%8E%AC;Building+the+Future%2C+One+Line+at+a+Time+%F0%9F%92%BB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%F0%9F%9A%80;Cybersecurity+Enthusiast+%F0%9F%94%90;AI+%26+Automation+Engineer+%F0%9F%A4%96;Business+Development+Strategist+%F0%9F%92%BC;Cloud+%26+DevOps+Engineer+%E2%98%81%EF%B8%8F;Content+Creator+%26+Tech+Educator+%F0%9F%8E%AC;Hack+it%2C+Build+it%2C+Scale+it+%F0%9F%8F%86)](https://git.io/typing-svg)
 
 </div>
 
@@ -14,21 +14,23 @@
 
 ## 🙋‍♂️ About Me
 
-I'm **Abhiram Lanka** — a passionate **Full Stack Developer & AI/Automation Engineer** who loves turning complex ideas into elegant, scalable solutions. I don't just write code; I craft experiences that matter.
+I'm **Abhiram Lanka** — a versatile **Full Stack Developer, Cybersecurity Enthusiast & Business Development Strategist** who thrives at the intersection of technology and growth. I don't just write code — I secure systems, build products, and scale businesses.
 
-By day I'm architecting cloud-native applications and intelligent automation pipelines. By night, I'm creating content to help the next generation of developers level up 🚀
+By day I'm architecting cloud-native apps, hunting vulnerabilities, and closing growth opportunities. By night, I'm creating content to help the next generation of builders level up 🚀
 
-- 🔭 Currently building **AI-powered tools and cloud automation systems**
-- ✍️ I share knowledge on **YouTube, Medium & Instagram** — making tech accessible
-- 🌐 Check out my work at **[abhiram-ops.github.io/abhiramportfolio](https://abhiram-ops.github.io/abhiramportfolio/)**
-- 🤝 Connect with me on **[LinkedIn](https://www.linkedin.com/in/abhiram-lanka-1696a5306/)**
+- 🔐 **Cybersecurity:** Passionate about ethical hacking, penetration testing, and building secure systems
+- 💼 **Business Dev:** Turning technical products into market-ready solutions with strategic growth mindset
+- 🤖 **AI/Automation:** Building intelligent pipelines that eliminate bottlenecks and drive efficiency
+- ✍️ Sharing knowledge on **YouTube, Medium & Instagram** — making tech and business accessible
+- 🌐 Portfolio: **[abhiram-ops.github.io/abhiramportfolio](https://abhiram-ops.github.io/abhiramportfolio/)**
+- 🤝 LinkedIn: **[Abhiram Lanka](https://www.linkedin.com/in/abhiram-lanka-1696a5306/)**
 
 ### ⚡ Fun Facts About Me
 
-- 🧠 I believe **automation is a superpower** — and I'm here to share it
-- 🎯 My motto: *"Build it, break it, fix it, ship it"*
-- 🌱 Always learning — currently exploring **LLMs, Agents & DevOps**
-- ☕ Powered by coffee, curiosity, and a relentless drive to ship
+- 🧠 I think like an **attacker** to build **stronger defenses** — and scale them into products
+- 🎯 My motto: *"Hack it. Build it. Scale it."*
+- 🌱 Always exploring **LLMs, Red Teaming, SaaS Business Models & DevSecOps**
+- ☕ Powered by coffee, curiosity, and an obsession with turning ideas into impact
 
 ---
 
@@ -52,7 +54,25 @@ By day I'm architecting cloud-native applications and intelligent automation pip
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### 🔧 Tools & DevOps
+### 🔐 Cybersecurity
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+
+### 💼 Business & Growth
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=google-analytics&logoColor=white)
+
+### 🔧 DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
@@ -61,6 +81,34 @@ By day I'm architecting cloud-native applications and intelligent automation pip
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🔐 Cybersecurity Focus Areas
+
+<div align="center">
+
+```
+🕵️ Penetration Testing    🛡️ Threat Intelligence    🌐 Web App Security
+🔍 OSINT & Recon          💣 Vulnerability Research  🔒 Network Security
+🧪 CTF Challenges          📋 Security Auditing       🚨 Incident Response
+```
+
+</div>
+
+---
+
+## 💼 Business Development Skills
+
+<div align="center">
+
+```
+📈 Growth Strategy        🤝 Partnership Building    💡 Product Strategy
+📊 Market Analysis        🚀 Go-To-Market Planning   💰 Revenue Modeling
+🎯 Lead Generation        📣 Brand Building          🌍 Community Growth
+```
+
+</div>
 
 ---
 
@@ -105,7 +153,7 @@ By day I'm architecting cloud-native applications and intelligent automation pip
 
 <div align="center">
 
-I'm always open to **collaborating on exciting projects**, discussing **new ideas**, or just having a great tech conversation!
+Whether you want to **collaborate on a project**, discuss **cybersecurity**, explore **business opportunities**, or just have a great tech conversation — I'm always open!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/abhiram-lanka-1696a5306/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat-square&logo=firefox)](https://abhiram-ops.github.io/abhiramportfolio/)
@@ -115,7 +163,7 @@ I'm always open to **collaborating on exciting projects**, discussing **new idea
 
 ---
 
-*"The best way to predict the future is to build it."* — **Abhiram Lanka** 🚀
+*"Hack it. Build it. Scale it."* — **Abhiram Lanka** 🏆
 
 ![Wave](https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf/bottom_header.svg)
 
